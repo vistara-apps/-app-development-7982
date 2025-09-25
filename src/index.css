@@ -4,17 +4,16 @@
 
 @layer base {
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    @apply bg-app-bg text-app-text;
   }
 }
 
 @layer components {
   .task-item-dragging {
-    transform: rotate(5deg);
-    z-index: 50;
+    @apply opacity-50 transform rotate-2;
   }
   
-  .task-item-drag-overlay {
-    cursor: grabbing !important;
+  .task-item-drag-over {
+    @apply border-app-primary border-2 border-dashed;
   }
 }
